@@ -27,8 +27,7 @@ This documentation covers:
 
 ### Prerequisites
 
-- Node.js 22.18.0 (managed via Volta)
-- Yarn 1.22.22
+- [mise](https://mise.jdx.dev/) to handle the Node.js and pnpm installation
 
 ### Installation
 
@@ -37,18 +36,22 @@ This documentation covers:
 git clone https://github.com/fairdataihub/posters-science-dev-docs.git
 cd posters-science-dev-docs
 
+# Install Node.js and pnpm
+mise trust # only needed the first time to trust this repository
+mise install
+
 # Install dependencies
-yarn install
+pnpm install
 ```
 
 ### Development
 
 ```bash
 # Start development server
-yarn dev
+pnpm dev
 
 # Or with custom port
-yarn docs:dev --port 3000
+pnpm docs:dev --port 3000
 ```
 
 The documentation will be available at `http://localhost:3000` or your custom port if you specified one.
@@ -57,10 +60,10 @@ The documentation will be available at `http://localhost:3000` or your custom po
 
 ```bash
 # Build for production
-yarn docs:build
+pnpm docs:build
 
 # Preview production build
-yarn docs:preview
+pnpm docs:preview
 ```
 
 ## Technology Stack

@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+
+# vitepress-plugin-mermaid pre-bundles these transitive dependencies of mermaid,
+# so Vite must be able to resolve them from the project root.
+publicHoistPattern:
+  - "@braintree/sanitize-url"
+  - cytoscape
+  - cytoscape-cose-bilkent
+  - dayjs
